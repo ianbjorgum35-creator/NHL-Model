@@ -1,0 +1,8 @@
+[project]
+name = "nhl-model"
+version = "0.1.0"
+description = "Pregame NHL score/probability pricing engine"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

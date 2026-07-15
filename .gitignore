@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Data layers - never commit raw scraped/downloaded data or the working DB
+data/raw/
+data/clean/
+data/features/
+*.sqlite
+*.sqlite3
+*.db
+
+.env
